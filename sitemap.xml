@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ==================== ENGLISH PAGES ==================== -->
+
+  <url>
+    <loc>https://sstred.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/index.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/about-us/about-us.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/about-us/about-us.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/about-us/about-us.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/contact-us/contact-us.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/contact-us/contact-us.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/contact-us/contact-us.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/hotel-supplies/hotel-supplies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/hotel-supplies/hotel-supplies.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/hotel-supplies/hotel-supplies.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/interior-design/interior-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/interior-design/interior-design.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/interior-design/interior-design.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/our-clients/our-clients.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/our-clients/our-clients.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/our-clients/our-clients.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/products/amenities-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/amenities-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/amenities-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/products/bathroom-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/bathroom-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/bathroom-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/products/beach-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/beach-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/beach-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/products/bedroom-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/bedroom-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/bedroom-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/products/other-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/other-products.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/other-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- ==================== ARABIC PAGES ==================== -->
+
+  <url>
+    <loc>https://sstred.com/ar/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/about-us/about-us.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/about-us/about-us.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/about-us/about-us.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/contact-us/contact-us.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/contact-us/contact-us.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/contact-us/contact-us.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/hotel-supplies/hotel-supplies.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/hotel-supplies/hotel-supplies.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/hotel-supplies/hotel-supplies.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/interior-design/interior-design.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/interior-design/interior-design.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/interior-design/interior-design.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/our-clients/our-clients.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/our-clients/our-clients.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/our-clients/our-clients.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/products/amenities-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/amenities-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/amenities-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/products/bathroom-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/bathroom-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/bathroom-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/products/beach-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/beach-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/beach-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/products/bedroom-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/bedroom-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/bedroom-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sstred.com/ar/products/other-products.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://sstred.com/ar/products/other-products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sstred.com/products/other-products.html"/>
+    <lastmod>2026-05-28</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+</urlset>
